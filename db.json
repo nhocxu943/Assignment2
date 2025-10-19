@@ -1,0 +1,173 @@
+{
+  "categories": [
+    {
+      "name": "Áo Nam",
+      "id": "1"
+    },
+    {
+      "id": "2",
+      "name": "Quần Nam"
+    },
+    {
+      "id": "3",
+      "name": "Váy & Đầm Nữ"
+    },
+    {
+      "id": "4",
+      "name": "Áo Nữ"
+    }
+  ],
+  "products": [
+    {
+      "id": "1",
+      "name": "Áo Thun Cổ Tròn Basic",
+      "cate_id": 1,
+      "detail": "Mô tả",
+      "image": "images/Aothun.jpg",
+      "price": 250000,
+      "stock": 50
+    },
+    {
+      "id": "2",
+      "name": "Quần Jean Nam Skinny Fit",
+      "cate_id": 2,
+      "detail": "Form skinny fit, tôn dáng...",
+      "image": "images/Aothun.jpg",
+      "price": 550000,
+      "stock": 30
+    },
+    {
+      "id": "3",
+      "name": "Váy Hoa Nhí Vintage",
+      "cate_id": 3,
+      "detail": "Phong cách vintage...",
+      "image": "images/Aothun.jpg",
+      "price": 420000,
+      "stock": 20
+    },
+    {
+      "id": "4",
+      "name": "Áo Sơ Mi Nữ Lụa Satin",
+      "cate_id": 4,
+      "detail": "Chất liệu lụa satin cao cấp...",
+      "image": "images/Aothun.jpg",
+      "price": 380000,
+      "stock": 40
+    },
+    {
+      "id": "5",
+      "name": "Áo Polo Nam Vải Cá Sấu",
+      "cate_id": 1,
+      "detail": "Vải cá sấu classic...",
+      "image": "images/Aothun.jpg",
+      "price": 350000,
+      "stock": 60
+    },
+    {
+      "id": "6",
+      "name": "Quần Kaki Nam Dáng Suông",
+      "cate_id": 2,
+      "detail": "Thiết kế dáng suông hiện đại...",
+      "image": "images/Aothun.jpg",
+      "price": 480000,
+      "stock": 35
+    },
+    {
+      "id": "7",
+      "name": "Đầm Dạ Hội Cúp Ngực",
+      "cate_id": 3,
+      "detail": "Thiết kế cúp ngực quyến rũ...",
+      "image": "images/Aothun.jpg",
+      "price": 790000,
+      "stock": 15
+    },
+    {
+      "id": "8",
+      "name": "Áo Croptop Tay Bồng",
+      "cate_id": 4,
+      "detail": "Kiểu dáng croptop trẻ trung...",
+      "image": "images/Aothun.jpg",
+      "price": 290000,
+      "stock": 55
+    }
+  ],
+  "users": [
+    {
+      "id": "1",
+      "name": "Admin",
+      "email": "admin@sussan.com",
+      "password": "123",
+      "role": "admin"
+    },
+    {
+      "id": "2",
+      "name": "khánh huy",
+      "email": "khanhhuy@gmail.com",
+      "password": "123",
+      "role": "member"
+    },
+    {
+      "id": 3,
+      "name": "huy khánh",
+      "email": "khank12@gmai.com",
+      "password": "bobacf13",
+      "role": "member"
+    }
+  ],
+  "orders": [
+    {
+      "id": "1",
+      "user_id": 1,
+      "items": [
+        {
+          "id": 1,
+          "name": "Áo Thun Cổ Tròn Basic",
+          "cate_id": 1,
+          "detail": "...",
+          "image": "images/Aothun.jpg",
+          "price": 250000,
+          "stock": 50,
+          "quantity": 4
+        }
+      ],
+      "created_date": "2025-10-06T06:28:49.942Z",
+      "status": "pending"
+    },
+    {
+      "id": "2",
+      "user_id": 2,
+      "items": [
+        {
+          "id": "3",
+          "name": "Váy Hoa Nhí Vintage",
+          "cate_id": 3,
+          "detail": "Phong cách vintage...",
+          "image": "images/Aothun.jpg",
+          "price": 420000,
+          "stock": 20,
+          "quantity": 1
+        }
+      ],
+      "created_date": "2025-10-19T10:22:50.686Z",
+      "status": "pending"
+    },
+    {
+      "id": 3,
+      "user_id": 3,
+      "items": [
+        {
+          "id": "3",
+          "name": "Váy Hoa Nhí Vintage",
+          "cate_id": 3,
+          "detail": "Phong cách vintage...",
+          "image": "images/Aothun.jpg",
+          "price": 420000,
+          "stock": 20,
+          "quantity": 1
+        }
+      ],
+      "created_date": "2025-10-19T10:30:36.108Z",
+      "status": "pending"
+    }
+  ]
+}
