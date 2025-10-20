@@ -14,7 +14,7 @@ Dự án đã hoàn thành đầy đủ các chức năng được yêu cầu ch
 - **Thanh toán:** Người dùng đăng nhập có thể tiến hành thanh toán, tạo một đơn hàng mới trong hệ thống.
 - **Trang cảm ơn:** Hiển thị sau khi người dùng thanh toán thành công.
 
-### Ch-ức năng cho Trang Quản trị (Admin)
+### Chức năng cho Trang Quản trị (Admin)
 - **Dashboard Thống kê:**
     - Thống kê tổng quan về **Doanh thu**, **Tổng sản phẩm đã bán**, và **Tổng số đơn hàng**.
     - Cho phép **lọc thống kê theo từng tháng** hoặc xem toàn bộ thời gian.
